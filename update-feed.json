@@ -1,0 +1,40 @@
+{
+  "feedVersion": "1.0",
+  "generatedAt": "2026-12-02T07:27:03.092Z",
+  "latestRelease": {
+    "version": "1.0.0",
+    "releaseDate": "2026-12-02T07:27:03.093Z",
+    "releaseTitle": "Data_app.AOS v1.0.0 Release",
+    "releaseNotes": "Official production build of Data_app.AOS — Business Management Suite.",
+    "newFeatures": [
+      "Google Drive verified ZIP backup & staged restore",
+      "Read-Only Mobile Companion PWA",
+      "Notification Center & verified software updates"
+    ],
+    "bugFixes": [
+      "Integrity, foreign key, and upgrade data preservation hardening"
+    ],
+    "improvements": [
+      "Offline-first reliability and performance tuning"
+    ],
+    "installerFile": "Data_app.AOS_Setup_1.0.0.exe",
+    "downloadUrl": "https://github.com/ARSHAD7161/data-app-aos-updates/releases/download/v1.0.0/Data_app.AOS_Setup_1.0.0.exe",
+    "fileSize": 138641139,
+    "sha256": "74784005bc2b6c26dc8f74711c309efba38e841c8f961f277a76b5da5497e827",
+    "minSupportedVersion": "1.0.0",
+    "forcedUpdate": false
+  },
+  "announcements": [
+    {
+      "id": "welcome-1.0.0",
+      "title": "Data_app.AOS v1.0.0 Available",
+      "shortDescription": "Business management suite with verified backups & notifications.",
+      "message": "Data_app.AOS v1.0.0 includes Universal Business Presets, Google Drive sync, Notification Center, and Read-Only Mobile Companion support.",
+      "category": "general",
+      "priority": "normal",
+      "publishedAt": "2026-12-02T07:27:03.093Z",
+      "minVersion": "1.0.0",
+      "active": true
+    }
+  ]
+}
