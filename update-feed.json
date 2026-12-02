@@ -1,9 +1,9 @@
 {
   "feedVersion": "1.0",
-  "generatedAt": "2026-12-02T09:38:06.183Z",
+  "generatedAt": "2026-12-02T09:56:57.903Z",
   "latestRelease": {
     "version": "1.0.0",
-    "releaseDate": "2026-12-02T09:38:06.185Z",
+    "releaseDate": "2026-12-02T09:56:57.906Z",
     "releaseTitle": "Data_app.AOS v1.0.0 Release",
     "releaseNotes": "Official production build of Data_app.AOS — Business Management Suite.",
     "newFeatures": [
@@ -19,8 +19,8 @@
     ],
     "installerFile": "Data_app.AOS_Setup_1.0.0.exe",
     "downloadUrl": "https://github.com/ARSHAD7161/data-app-aos-updates/releases/download/v1.0.0/Data_app.AOS_Setup_1.0.0.exe",
-    "fileSize": 138641244,
-    "sha256": "ea1e3d105c7b549750f7f38ac046c9855eaccc7bab60deda1350d0dab0d19ac5",
+    "fileSize": 138647898,
+    "sha256": "9e4f9137f06234e8729079949740034108d34b2659e5315aec7877e6916f7f3d",
     "minSupportedVersion": "1.0.0",
     "forcedUpdate": false
   },
@@ -32,7 +32,7 @@
       "message": "Data_app.AOS v1.0.0 includes Universal Business Presets, Google Drive sync, Notification Center, and Read-Only Mobile Companion support.",
       "category": "general",
       "priority": "normal",
-      "publishedAt": "2026-12-02T09:38:06.185Z",
+      "publishedAt": "2026-12-02T09:56:57.906Z",
       "minVersion": "1.0.0",
       "active": true
     }
